@@ -136,37 +136,6 @@
 ]]></description>
 </item>
 <item>
-<title>[Kaivax] Alterac Valley Adjustments - November 25</title>
-<link>https://thunderfurybbotw.github.io/RSS/blue/items/31066214-v1.html</link>
-<guid isPermaLink="false">blue-31066214-v1</guid>
-<pubDate>Wed, 25 Nov 2026 23:04:33 +0000</pubDate>
-<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 567 楼</p><p>With additional hotfixes that are now live, we have further increased the amount of reputation gained from defeating Lieutenants and holding graveyards and mines at the end of long matches, and we’ve shortened the threshold for a “long match” bonus reputation to 20 minutes (was 60 minutes in Era and prior to today’s adjustments).</p>
-<p>The overall intent for all of these changes was for games to feel more meaningful while trying to maintain a similar amount of rep gained over a similar play time within the battleground, even with longer match lengths. There will be fluctuations depending on how successful you are at destroying towers and holding capture points at the end of a match however.</p>
-<p>These changes will be included in <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/">today’s hotfixes update</a> along with those listed in the OP.</p>]]></description>
-</item>
-<item>
-<title>[Kaivax] Alterac Valley Adjustments - November 25</title>
-<link>https://thunderfurybbotw.github.io/RSS/blue/items/31062986-v1.html</link>
-<guid isPermaLink="false">blue-31062986-v1</guid>
-<pubDate>Wed, 25 Nov 2026 19:42:28 +0000</pubDate>
-<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 1 楼</p><p>We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.</p>
-<h2><a aria-label="Heading link" class="anchor" href="https://us.forums.blizzard.com#p-31062986-player-versus-player-1" name="p-31062986-player-versus-player-1"></a>Player versus Player</h2>
-<ul>
-<li><strong>Alterac Valley</strong>
-<ul>
-<li>Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution.</li>
-<li>Reputation from killing enemy NPCs has been increased.</li>
-<li>Damage and Health has been increased for all enemy creatures in Alterac Valley.</li>
-<li>Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away.</li>
-<li>Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack.</li>
-<li>Generals now deal more damage.</li>
-<li>Fixed a bug where some Generals were not as powerfully defensive as intended.</li>
-<li>Generals now have increased stealth detection.</li>
-</ul>
-</li>
-</ul>]]></description>
-</item>
-<item>
 <title>[Kaivax] The WoW Forever Podcast: Episode 8 - Catching Up On Classes</title>
 <link>https://thunderfurybbotw.github.io/RSS/blue/items/30984557-v1.html</link>
 <guid isPermaLink="false">blue-30984557-v1</guid>
@@ -189,6 +158,19 @@
 </a>
 </div>
 ]]></description>
+</item>
+<item>
+<title>[Kaivax] The majority WANTS increased dungeon XP</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/30843939-v1.html</link>
+<guid isPermaLink="false">blue-30843939-v1</guid>
+<pubDate>Tue, 10 Nov 2026 21:35:22 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 254 楼</p><aside class="quote no-group" data-display-name="Rarity" data-full="true" data-post="176" data-topic="2406555" data-username="Rarity-sargeras">
+<div class="title"><img alt="" class="avatar" height="20" src="https://render.worldofwarcraft.com/us/character/sargeras/53/191342645-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg" width="20"/> Rarity:<div class="quote-controls"></div></div>
+<blockquote>
+<p>It’s 36% of vanilla dungeon xp</p>
+</blockquote>
+</aside>
+<p>We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have subsequently felt that the adjustment is working well to produce dungeon leveling speeds that fit with the rest of WoW Forever content.</p>]]></description>
 </item>
 <item>
 <title>[Kaivax] WoW Forever Beta Development Notes – Updated November 2（已更新）</title>
