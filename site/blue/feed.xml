@@ -4,7 +4,125 @@
 <link>https://us.forums.blizzard.com/en/wow/c/wow-forever/346</link>
 <description>暴雪官方论坛《魔兽世界：永恒》分区里暴雪员工的回复，非官方 RSS。</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 18:02:05 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:13:46 +0000</lastBuildDate>
+<item>
+<title>[Kaivax] Class Tuning Incoming – December 4, 7</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31184124-v1.html</link>
+<guid isPermaLink="false">blue-31184124-v1</guid>
+<pubDate>Fri, 04 Dec 2026 21:13:46 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 537 楼</p><aside class="quote no-group" data-display-name="Stacyxo" data-post="274" data-topic="2438971" data-username="Stacyxo-whitemane">
+<div class="title"><img alt="" class="avatar" height="20" src="https://render.worldofwarcraft.com/classic1x-us/character/whitemane/203/54520011-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg" width="20"/> Stacyxo:<div class="quote-controls"></div></div>
+<blockquote>
+<p>we is cookin</p>
+</blockquote>
+</aside>
+<p>Fixed the typo there. One of those changes is to Garrote.</p>]]></description>
+</item>
+<item>
+<title>[Kaivax] Class Tuning Incoming – December 4, 7（已更新）</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31181612-v2.html</link>
+<guid isPermaLink="false">blue-31181612-v2</guid>
+<pubDate>Fri, 04 Dec 2026 21:11:10 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 修改了第 1 楼（第 2 版）</p><p>Over the last couple of weeks, we’ve seen an increasing number of WoW: Forever players completing their leveling journey to 60. We’ve gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data. We’ve come to the conclusion that a round of class tuning is in order.</p>
+<p>With a series of hotfixes that will separately go live today and on Monday, December 7, we’re addressing the classes that are the biggest outliers at this time, with the goal of bringing those that are under- and over-performing closer together.</p>
+<h2><a aria-label="Heading link" class="anchor" href="https://us.forums.blizzard.com#p-31181612-classes-1" name="p-31181612-classes-1"></a><strong>Classes</strong></h2>
+<ul>
+<li><strong>Druid</strong>
+<ul>
+<li>Natural Reaction Dodge bonus increased to 2/4/6/8/10% (was 1/2/3/4/5%).</li>
+<li>Thick Hide armor per level increased to 1/2/3 (was 0.66/1.33/2).</li>
+<li>Lacerate weapon damage per stack increased to 20% (was 10%).</li>
+<li>Maul threat generated is now on a multiplier of 1.2 (was 1.75).</li>
+<li>Lacerate weapon damage threat generated is now on a multiplier of 1.5 (was 3.33).</li>
+<li>Lacerate damage-over-time threat generated is now on a multiplier of 2.3 (was 3.33).</li>
+<li>Primal Bite threat generated is now on a multiplier of 2.1 (was 3).</li>
+</ul>
+</li>
+<li><strong>Hunter</strong>
+<ul>
+<li><em>Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.</em></li>
+<li>Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.</li>
+<li>Damage on all ranks of Arcane Shot reduced by approximately 30%.</li>
+<li>Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.</li>
+<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.</li>
+<li>Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).</li>
+<li>Volley now has a 30 second cooldown.</li>
+<li>Summon Hawk damage reduced by approximately 25%.
+<ul>
+<li><em>Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.</em></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Paladin</strong>
+<ul>
+<li>Righteous Fury bonus to all threat generated increased to 80% (was 33%).</li>
+<li>Damage from Seal of Fury, Judgement of Fury, and Holy Shield reduced by approximately 18%.</li>
+<li>Seal of Fury will now convert 100% of the damage it deals into an absorb (was 50%).</li>
+<li>Improved Righteous Fury now reduces damage taken while Righteous Fury is active by 4/8/12% (was 3/6/9%).</li>
+<li><strong>Holy</strong>
+<ul>
+<li>Holy Shock base healing value before modifiers increased by 20%.</li>
+<li>Oath of Light’s benefits increased by approximately 50%.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Priest</strong>
+<ul>
+<li><strong>Shadow</strong>
+<ul>
+<li>Shadow Weaving now increases the Priest’s Shadow damage by 3% per stack (was 2% per stack).</li>
+<li>Improved Mind Flay now increases Mind Flay damage per subsequent tick by 18/25% (was 10/20%).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Rogue</strong>
+<ul>
+<li>Eviscerate damage increased by 11%.</li>
+<li>Deadly Poison damage increased by 35%.</li>
+<li>Instant Poison damage increased by 20%.</li>
+<li>Garrote damage increased by 18%.</li>
+<li>Rupture damage increased by 18%.</li>
+<li><strong>Assassination</strong>
+<ul>
+<li>Mutilate damage increased to 100% weapon damage (was 90%) and now deals 50% increased damage to Poisoned targets (was 20%).</li>
+</ul>
+</li>
+<li><strong>Combat</strong>
+<ul>
+<li>Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).</li>
+</ul>
+</li>
+<li><strong>Subtlety</strong>
+<ul>
+<li>Hemorrhage now deals 145% weapon damage (was 100%), increased to 210% with a dagger equipped (was 145%), and increases Rupture and Garrote damage done by the Rogue by 40% (was 15%).</li>
+<li>Boot Knife now also decreases the cost of your next Finishing Move by 10 Energy when it triggers.</li>
+<li>Death Mark’s cap on stored damage has been increased by 50%.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Shaman</strong>
+<ul>
+<li><strong>Elemental</strong>
+<ul>
+<li>Call of Thunder talent now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.</li>
+<li>Lightning Mastery cooldown reduced to 2 minutes (was 3 minutes).</li>
+</ul>
+</li>
+<li><strong>Enhancement</strong>
+<ul>
+<li>Maelstrom Weapon now also increases Spell Hit chance by 1/3/5/7/9% and increases damage done by Lightning Bolt per stack of Maelstrom by 3/6/9/12/15%.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>Again, the adjustments listed above will separately go live to all regions today and on Monday, and we will confirm completion of each change afterward in our <a href="https://worldofwarcraft.blizzard.com/en-us/news/24315281/">hotfixes update</a>.</p>
+<p>We anticipate doing additional tuning in the future as more players hit 60 and begin to obtain stronger gear from various sources. We will let you know when those changes are coming.</p>]]></description>
+</item>
 <item>
 <title>[Kaivax] The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee</title>
 <link>https://thunderfurybbotw.github.io/RSS/blue/items/31165915-v1.html</link>
@@ -40,19 +158,6 @@
 </a>
 </div>
 ]]></description>
-</item>
-<item>
-<title>[Kaivax] The majority WANTS increased dungeon XP</title>
-<link>https://thunderfurybbotw.github.io/RSS/blue/items/30843939-v1.html</link>
-<guid isPermaLink="false">blue-30843939-v1</guid>
-<pubDate>Tue, 10 Nov 2026 21:35:22 +0000</pubDate>
-<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 254 楼</p><aside class="quote no-group" data-display-name="Rarity" data-full="true" data-post="176" data-topic="2406555" data-username="Rarity-sargeras">
-<div class="title"><img alt="" class="avatar" height="20" src="https://render.worldofwarcraft.com/us/character/sargeras/53/191342645-avatar.jpg?alt=/wow/static/images/2d/avatar/10-1.jpg" width="20"/> Rarity:<div class="quote-controls"></div></div>
-<blockquote>
-<p>It’s 36% of vanilla dungeon xp</p>
-</blockquote>
-</aside>
-<p>We’ve tracked this very carefully, and the hotfix that we deployed on Sunday, November 8 took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era. We have subsequently felt that the adjustment is working well to produce dungeon leveling speeds that fit with the rest of WoW Forever content.</p>]]></description>
 </item>
 <item>
 <title>[Kaivax] WoW Forever Beta Development Notes – Updated November 2（已更新）</title>
