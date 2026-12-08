@@ -4,7 +4,14 @@
 <link>https://foreverchanges.pro/zh-tw/patch-notes</link>
 <description>ForeverChanges.pro 的 Beta 更新档说明，非官方 RSS。</description>
 <language>zh-tw</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>2026年12月7日 · 熱修正</title>
+<link>https://thunderfurybbotw.github.io/RSS/items/2026-12-07.html</link>
+<guid isPermaLink="false">foreverchanges-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<description><![CDATA[<div class="bt-build-body"><div class="pn-points"><p><a href="https://us.forums.blizzard.com/en/wow/t/2403040/20" rel="noreferrer">Blizzard的更新說明</a>：</p><section class="pn-topic" data-topic="classes"><h3>職業</h3><ul class="pn-live-lines"><li><b>調整 </b><span>修正了一些Forever開發早期的牧師和獵人天賦意外可用的問題。投入這些天賦的天賦點數已退還。</span></li><li><b>調整 </b><span>暴雪的說明也列出了12月4日公布的職業調整。它在下方12月4日的熱修正中：獵人的改動於12月4日上線，德魯伊、聖騎士、牧師、盜賊和薩滿的改動於12月5日上線。</span></li></ul></section><section class="pn-topic" data-topic="dungeons"><h3>地城</h3><ul class="pn-live-lines"><li><b>調整 </b><span>首領戰的拾取後綁定獎勵現在僅限擊敗首領時在場的玩家。這包括厄運之槌結尾的貢品寶箱。</span></li></ul></section><section class="pn-topic" data-topic="items"><h3>物品</h3><ul class="pn-live-lines"><li><b>增強 </b><span>修正了屠魔藥水和野獸殺手藥水分別對惡魔和野獸不提供遠程攻擊強度的問題。</span></li><li><b>增強 </b><span>主教之冠現在會正確縮短德魯伊法術復活的施法時間。</span></li><li><b>削弱 </b><span>巫妖的食指、魔像心臟、造物者火花、失序精華、不死引擎和瓶裝尖嘯賣給商人的價格現在為50銀（原為2金50銀）。<!-- --></span></li><li><b>調整 </b><span>修正了一些物品沒有顯示其提供給玩家的熟練度的問題（例如亡者之骨套裝的5件獎勵）。這只是顯示錯誤，現已修正。</span></li><li><b>調整 </b><span>龍人能量徽章不再在靈魂鏈結轉移傷害為0時於每次轉移都觸發。</span></li><li><b>調整 </b><span>黃金雕像、金戒指、銀項鏈、巨大石英寶石和金塊現在拾取後綁定。</span></li></ul></section><section class="pn-topic" data-topic="professions"><h3>專業技能</h3><ul class="pn-live-lines"><li><b>增強 </b><span>裁縫：修正了圖樣：塞納里奧草藥包不會出現在Mishta商品清單中的錯誤。</span></li></ul></section><section class="pn-topic" data-topic="quests"><h3>任務</h3><ul class="pn-live-lines"><li><b>增強 </b><span>燃燒平原：為任務“A Taste of Flame”從Frenzied Black Drake取得Black Dragonflight Molt時，現在所有隊伍成員都會獲得。</span></li><li><b>增強 </b><span>荒蕪之地：任務“Badlands Reagent Run”現在會顯示更多禿鷹的位置，以取得Buzzard Gizzards。區域中的禿鷹也增加了。</span></li></ul></section></div></div>]]></description>
+</item>
 <item>
 <title>2026年12月5日 · 版本 1.60.1.71309</title>
 <link>https://thunderfurybbotw.github.io/RSS/items/1.60.1.71309.html</link>
@@ -74,12 +81,5 @@
 <guid isPermaLink="false">foreverchanges-2026-11-22</guid>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <description><![CDATA[<div class="bt-build-body"><div class="pn-points"><p><a href="https://us.forums.blizzard.com/en/wow/t/2426335/4" rel="noreferrer">Blizzard的更新說明</a>：</p><section class="pn-topic" data-topic="items"><h3>物品</h3><ul class="pn-live-lines"><li><b>調整 </b><span>寶箱、垃圾箱、暗月獎、寶石袋以及其他幾種容器（如「海盜的手提箱」和「索瑞森家族寶石」），現在打開時會將內容物直接放入你的背包。暴雪表示這是暫時措施，正在製作正式修正，屆時將恢復查看寶箱內容及部分拾取的功能。</span></li></ul></section></div></div>]]></description>
-</item>
-<item>
-<title>2026年11月21日 · 熱修正</title>
-<link>https://thunderfurybbotw.github.io/RSS/items/2026-11-21.html</link>
-<guid isPermaLink="false">foreverchanges-2026-11-21</guid>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<description><![CDATA[<div class="bt-build-body"><div class="pn-points"><p>11月20日用戶端的熱修正，11月22日03:29 UTC首次出現在開服伺服器傳送的快取中。暴雪尚未為其發布說明。風莓汁的商人價格現在為1銀25銅（原為25銅）。</p><section class="pn-topic" data-topic="items"><h3>物品</h3><ul class="pn-live-lines"><li><b>削弱 </b><span>風莓汁的商人價格為1銀25銅（原為25銅），售價為6銅（原為5銅）。</span></li></ul></section></div></div>]]></description>
 </item>
 </channel></rss>
