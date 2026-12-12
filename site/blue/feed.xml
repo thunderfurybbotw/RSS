@@ -4,121 +4,156 @@
 <link>https://us.forums.blizzard.com/en/wow/c/wow-forever/346</link>
 <description>暴雪官方论坛《魔兽世界：永恒》分区里暴雪员工的回复，非官方 RSS。</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 23:29:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:56:24 +0000</lastBuildDate>
 <item>
-<title>[Kaivax] WoW Forever Raid Adjustments – December 10（已更新）</title>
-<link>https://thunderfurybbotw.github.io/RSS/blue/items/31276332-v2.html</link>
-<guid isPermaLink="false">blue-31276332-v2</guid>
-<pubDate>Thu, 10 Dec 2026 23:29:00 +0000</pubDate>
-<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 修改了第 1 楼（第 2 版）</p><p>It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning for a few of the bosses that need it the most. </p>
-<p>We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups.</p>
-<p>Our conclusion today has been: a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like. With hotfixes that are now live:<br/> <br/> <strong>Barrow Deeps</strong></p>
+<title>[Kaivax] WoW Forever Class Tuning Incoming - December 15</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31295663-v1.html</link>
+<guid isPermaLink="false">blue-31295663-v1</guid>
+<pubDate>Sat, 12 Dec 2026 05:56:24 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 2 楼</p><p>We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes.</p>
+<p><strong>Classes</strong></p>
 <ul>
-<li>All enemies’ melee damage reduced by 25%.</li>
-<li>Deepfrost Webspinner’s Poison Spray damage reduced by 12%.</li>
-<li>Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.</li>
-<li>Deepscar Wendigo’s Frost Breath damage reduced by 10%.</li>
-<li>Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%.</li>
-<li>Deepscar Hunter's Rend Flesh damage reduced by 10%.</li>
-<li><strong>Chillhowl</strong>
+<li><strong>Warrior</strong>
 <ul>
-<li>Health reduced by 20%.</li>
-<li>Blizzard damage reduced by 10%.</li>
-<li>Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.</li>
+<li><strong>Arms</strong>
+<ul>
+<li>Spearing Strike now generates 15 Rage (was a 15 Rage cost).</li>
+<li>Spearing Strike now generates 15 Rage (was a 15 Rage cost).</li>
+<li>Spearing Strike now also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, or Templar’s Bulwark).</li>
+<li>Mortal Strike now deals 150% Weapon damage (Was 100%).</li>
 </ul>
 </li>
-<li><strong>Khalith the Dreadspinner</strong>
+<li><strong>Fury</strong>
 <ul>
-<li>Broodweaver Arrax health reduced by 10%.</li>
-<li>Khalith the Dreadspinner health reduced by 10%.</li>
-<li>Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.</li>
+<li>Enrage now provides a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.</li>
+<li><em>Developers’ notes: Enrage from being critically struck is only overwritten by the weaker Enrage if the remaining duration is less than 3 seconds. This is to prevent a situation where a Warrior gets a 25% increase and then immediately overwrites it with a 10% increase.</em></li>
 </ul>
 </li>
-<li><strong>Amethrax</strong>
+<li><strong>Protection</strong>
 <ul>
-<li>Geode Pulse damage reduced by 10%.</li>
-</ul>
-</li>
-<li><strong>Elder Tangleclaw</strong>
-<ul>
-<li>All four totems (Earth, Fire, Wind, Water) health reduced by 20%.</li>
-<li>Elder Tangleclaw health reduced by 20%.</li>
-<li>Crushing Waters health reduced by 20%.</li>
-</ul>
-</li>
-<li><strong>Well of Sorrow</strong>
-<ul>
-<li>Health reduced by 20%.</li>
-<li>Power Overwhelming damage reduced by 20% per stack.</li>
-<li>Corrupted Tears health reduced by 20%.</li>
+<li>Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction).</li>
 </ul>
 </li>
 </ul>
-<p><strong>Hyjal Summit</strong></p>
+</li>
+</ul>
+<p>We’ll confirm in <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/">the hotfixes update post</a> once the changes are live.</p>]]></description>
+</item>
+<item>
+<title>[Kaivax] WoW Forever Class Tuning Incoming - December 15</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31295661-v1.html</link>
+<guid isPermaLink="false">blue-31295661-v1</guid>
+<pubDate>Sat, 12 Dec 2026 05:55:21 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 1 楼</p><p>With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level.</p>
+<p><strong>Classes</strong></p>
 <ul>
-<li>All enemies’ melee damage reduced by 25%.</li>
-<li>Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%.</li>
-<li>Snow Giant Frostbolt Volley casts less frequently.</li>
-<li>Snow Giant Frost Nova damage reduced by 50%.</li>
-<li><strong>Bandalar</strong>
+<li><strong>Paladin</strong>
 <ul>
-<li>Bandalar health reduced by 20%.</li>
-<li>Treants’ health reduced by 20%.</li>
-<li>Thorns aura damage reduced by 15%.</li>
+<li>Holy Shock base healing (before spell power) increased by 100%.</li>
+<li>Oath of Light bonus to Holy Shock increased by 74%, making the bonus at max level 600 (was 345). Bonus to Flash of Light increased by 100%, making the bonus at max level 350 (was 175). Oath of Light no longer has a Mana cost.</li>
+<li>Infusion of Light no longer has charges and now reduces the cast time of Holy Light by 1 second for the full 15 seconds.</li>
+<li>Illumination now refunds 70% of the base mana cost of Flash of Light, Holy Light, Light’s Vigil, or Holy Shock (was a 50% mana refund).</li>
+<li>Light’s Vigil (all ranks) mana cost reduced by 20%.</li>
 </ul>
 </li>
-<li><strong>Time-Lost Battalion</strong>
+<li><strong>Priest</strong>
 <ul>
-<li>Chaotic Attack damage reduced by 10%.</li>
-<li>Phasic Rend damage reduced by 10%.</li>
+<li>Soul Warding mana discount to Power Word: Shield increased to 60% (was 15%).</li>
+<li>Penance base healing increased by 100%.</li>
+<li>Power Infusion now also always applies its effect to the Priest as well as the Priest’s target.</li>
+<li>Power Word: Shield now receives the benefits of Power Infusion.</li>
 </ul>
 </li>
-<li><strong>Old Gloomlurker</strong>
+<li><strong>Shaman</strong>
 <ul>
-<li>Mist-Forgotten Horrors health reduced by 25%.</li>
-<li>Gruesome Wail damage reduced by 10%.</li>
-</ul>
-</li>
-<li><strong>Elder Minderel</strong>
-<ul>
-<li>Ala'ro's health reduced by 10%.</li>
-<li>Elder Minderel's health reduced by 10%.</li>
-<li>Moonfire direct damage reduced by 10%.</li>
-<li>Moonfire periodic damage reduced by 10%.</li>
-</ul>
-</li>
-<li><strong>Ancient of Decay</strong>
-<ul>
-<li>Health reduced by 20%.</li>
-<li>Mycosis damage reduced by 20%.</li>
-</ul>
-</li>
-<li><strong>Gharalis</strong>
-<ul>
-<li>Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%.</li>
-</ul>
-</li>
-<li><strong>Anara Chillwind</strong>
-<ul>
-<li>Health reduced by 20%.</li>
-<li>Lunar Cascade damage reduced by 20%.</li>
-<li>Starfall impact time increased by 0.5 seconds.</li>
-<li>Starfall now has a spell visual indicating its impact location.</li>
-<li>Starfall now grabs the targets location when the cast completes and not slightly after.</li>
-<li>Singularity periodic damage reduced by 20%.</li>
-</ul>
-</li>
-<li><strong>The Wild King</strong>
-<ul>
-<li>Dreamfall damage reduced by 10%.</li>
-<li>Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.</li>
+<li>Riptide cooldown reduced to 8 seconds (was 12), and its benefit from spell power increased to 20% per tick (was 10%).</li>
+<li>Riptide now has an initial tick on application, and its bonus to Chain Heal is increased to 50% (was 25%).</li>
+<li>Purification now also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 seconds.</li>
+<li>Tidal Focus mana reduction to healing spells is now 2/4/6/8/10% (was 1/2/3/4/5%).</li>
+<li>Mana Tide Totem mana granted increased by 25%.</li>
 </ul>
 </li>
 </ul>
-<p>We have a known issue affecting those who complete Hyjal Summit. The quest “The Wild King Must Die” is currently offering no rewards. We will get this bug fixed as quickly as possible next week. For players who complete the quest before it’s fixed, we’ll grant the rewards in a subsequent hotfix.</p>
-<p>As you can see, this round of changes is aimed primarily at smoothing out some difficulty and healing requirements around unavoidable raid damage and bringing the health of early and mid-tier bosses down to make the fight length more manageable on mana bars.</p>
-<p>As we said before, we want raids to both be approachable, but also for there to be some aspirational goals, particularly in the final few bosses in each raid. We’ll continue to keep an eye on everything in the days to come.</p>
-<p>Thank you very much for all of your feedback!</p>]]></description>
+<p>We’ll confirm in <a href="https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/">the hotfixes update post</a> once the changes are live.</p>]]></description>
+</item>
+<item>
+<title>[Kaivax] WoW Forever Raid Items Update Incoming</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31293503-v1.html</link>
+<guid isPermaLink="false">blue-31293503-v1</guid>
+<pubDate>Sat, 12 Dec 2026 01:35:54 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 1 楼</p><p>As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could be a better fit for players who have done a significant amount of pre-raid gearing.</p>
+<p>We expect this work to be complete on Monday, December 14, and when we deploy our hotfixes, a majority of drops from the raids will be affected. For encounters in the first half of each raid, we’re primarily improving usefulness and utility of items that drop, while for encounters in the latter half of each raid, we’re also making some modest increases to item-levels.</p>
+<p><strong>Example 1: From Ancient of Decay in Hyjal Summit</strong><br/>
+<div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/9KVe1JsNrepzZYQdVj9kDoLzqbX.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png" title="image (1)"><img alt="image (1)" data-base62-sha1="9KVe1JsNrepzZYQdVj9kDoLzqbX" height="177" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png" width="286"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (1)</span><span class="informations">286×177 5.63 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div><br/>
+<img alt=":right_arrow:" class="emoji only-emoji" height="20" src="https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15" title=":right_arrow:" width="20"/><br/>
+<div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/zSI8a90MItxsRof6xdU4aYvU9tS.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png" title="image (2)"><img alt="image (2)" data-base62-sha1="zSI8a90MItxsRof6xdU4aYvU9tS" height="209" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png" width="245"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (2)</span><span class="informations">245×209 65.3 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Example 2: From Vaelorian in Hyjal Summit</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/4ODlaMu5U8Qel78ESg2uHuqXjrC.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png" title="image (3)"><img alt="image (3)" data-base62-sha1="4ODlaMu5U8Qel78ESg2uHuqXjrC" height="212" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png" width="286"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (3)</span><span class="informations">286×212 5.03 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div><br/>
+<img alt=":right_arrow:" class="emoji only-emoji" height="20" src="https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15" title=":right_arrow:" width="20"/><br/>
+<div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/hwzTGoGQ9zZQGOsUD3rdWk5Saye.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png" title="image (4)"><img alt="image (4)" data-base62-sha1="hwzTGoGQ9zZQGOsUD3rdWk5Saye" height="188" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png" width="247"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (4)</span><span class="informations">247×188 59.5 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Example 3: From Sylvestris Dusksong] in Hyjal Summit</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/haOQUl3ht98Ucb9e6RZTyrfmV3l.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png" title="image (9)"><img alt="image (9)" data-base62-sha1="haOQUl3ht98Ucb9e6RZTyrfmV3l" height="178" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png" width="288"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (9)</span><span class="informations">288×178 4.05 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div><br/>
+<img alt=":right_arrow:" class="emoji only-emoji" height="20" src="https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15" title=":right_arrow:" width="20"/><br/>
+<div class="lightbox-wrapper"><a class="lightbox" data-download-href="/en/wow/uploads/short-url/nXEqIHdksEAWWyVDehjJnglXGgN.png?dl=1" href="https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png" title="image (10)"><img alt="image (10)" data-base62-sha1="nXEqIHdksEAWWyVDehjJnglXGgN" height="189" src="https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png" width="248"/><div class="meta"><svg aria-hidden="true" class="fa d-icon d-icon-far-image svg-icon"><use href="#far-image"></use></svg><span class="filename">image (10)</span><span class="informations">248×189 60.3 KB</span><svg aria-hidden="true" class="fa d-icon d-icon-discourse-expand svg-icon"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>We’re being very careful with these changes we’re making to items, as we’ve made a long-term commitment to minimizing the increase of player power in WoW: Forever. Our goal here is to honor that commitment while respecting the level of coordination and effort that goes into forming a raid group and taking on new raid encounters.</p>
+<p>We encourage raiders to hang onto raid drops to see if they might become more desirable after this update is complete.</p>
+<p>Thank you very much for your feedback, and good luck in there!</p>]]></description>
+</item>
+<item>
+<title>[Kaivax] Adjustments to Consumables are Now Live - December 11</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/31290968-v1.html</link>
+<guid isPermaLink="false">blue-31290968-v1</guid>
+<pubDate>Fri, 11 Dec 2026 22:06:43 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Kaivax</b>（Community Manager） 回复于第 1 楼</p><p>Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningful.</p>
+<p>Combined with shorter, smoother boss encounters reducing wipe re-buffs and mana strain, we’ve completed a set of changes that should lower the crafting cost of the biggest raid consumables, reduce how often you need to refresh Elixirs mid-raid, and increase the flow of raid materials coming from endgame dungeons.</p>
+<p><strong>Professions</strong></p>
+<ul>
+<li><strong>Alchemy</strong>
+<ul>
+<li>All stat-increase Elixirs with a 30 minute duration have had their duration increased to 1 hour. Elixirs that previously lasted 1 hour and all short-duration utility/novelty potions remain unchanged.</li>
+<li>Winterfall Firewater and Distilled Firewater now last 30 minutes (was 20 minutes).</li>
+<li>Flask of the Titans now requires 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10).</li>
+<li>Flask of Distilled Wisdom now requires 20 Dreamfoil (was 30) and 6 Icecap (was 10).</li>
+<li>Flask of Supreme Power now requires 20 Dreamfoil (was 30) and 6 Mountain Silversage (was 10).</li>
+<li>Flask of Chromatic Resistance now requires 20 Icecap (was 30) and 6 Mountain Silversage (was 10).</li>
+<li>Greater Mageblood Elixir now requires 2 Blindweed (was 3) and 1 Arthas’ Tears (was 2).</li>
+<li>Elixir of the Phalanx now requires 2 Sungrass (was 4).</li>
+<li>Elixir of Ferocity now requires 2 Gromsblood (was 3).</li>
+<li>Elixir of Cunning now requires 1 Gromsblood (was 2).</li>
+<li>Elixir of the Grizzly now requires 2 Gromsblood (was 3).</li>
+<li>Elixir of the Whale now requires 2 Dreamfoil (was 3).</li>
+<li>Elixir of Sages now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).</li>
+<li>Elixir of the Owl now requires 3 Dreamfoil (was 4) and a Crystal Vial (was Imbued Vial).</li>
+<li>Elixir of Shadow Power now requires 2 Ghost Mushroom (was 3).</li>
+<li>Greater Arcane Elixir now requires 2 Dreamfoil (was 3).</li>
+<li>Elixir of Nature Power now requires 3 Golden Sansam (was 4) and 1 Sungrass (was 2).</li>
+<li>Elixir of Wicked Regeneration now requires 1 Dreamfoil (was 2).</li>
+<li>Elixir of Greater Spirit now requires 2 Arthas’ Tears (was 3).</li>
+<li>Greater Cleric’s Elixir now requires 2 Arthas’ Tears (was 3).</li>
+<li>Elixir of Greater Fortitude now requires 3 Sungrass (was 4).</li>
+<li>Distilled Firewater now requires 1 Gromsblood (was 2).</li>
+<li>Major Mana Potion now requires 2 Dreamfoil (was 3) and 1 Icecap (was 2).</li>
+<li>Superior Mana Potion now requires 1 Sungrass (was 2) and 1 Blindweed (was 2).</li>
+<li>Mighty Rage Potion now requires 2 Gromsblood (was 3).</li>
+<li>Major Mender’s Potion now requires 2 Dreamfoil (was 3) and a Crystal Vial (was Imbued Vial).</li>
+<li>Major Frenzy Potion now requires 2 Plaguebloom (was 3) and a Crystal Vial (was Imbued Vial).</li>
+<li>Major Spellblasting Potion now requires a Crystal Vial (was Imbued Vial).</li>
+</ul>
+</li>
+</ul>
+<p><strong>Rewards</strong></p>
+<ul>
+<li><strong>Damaged Undermine Supply Crate</strong>
+<ul>
+<li>Now provides significantly increased yields across the crate’s material pool, with stronger weighting toward high-demand raiding herbs.</li>
+<li>Now has a substantially increased chance to contain a rare bonus material in each crate.</li>
+<li>Now contains Dark Rune and Death Lotus and an increased yield of existing rare drops.</li>
+<li>No longer rewards Raw Winter Squid, Stonescale Eel, Devilsaur Leather, or Huge Emerald.</li>
+</ul>
+</li>
+</ul>
+<p>Our goal with this round of changes is to relieve pressure on the heaviest raid bottlenecks from both sides, cutting raw herb demand on the most costly recipes and extending Elixir uptime, while giving players running dungeons a much stronger way to feed crafting materials back into the economy.</p>
+<p>We’ll continue keeping a close eye on consumable pricing and profession health in the days ahead.</p>]]></description>
 </item>
 <item>
 <title>[Kaivax] The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy</title>
@@ -2848,6 +2883,17 @@ September 18, 2026</h2>
 </blockquote>
 <p>Our stance on RMT in World of Warcraft is crystal clear: any account belonging to any player that is found to have participated in generating, selling, buying, or receiving illicit gold is subject to the gold being removed, account suspensions, or permanent account closures.</p>
 <p>Thank you to every player who has provided feedback on this subject. You’ve participated in making this Beta invaluable to us as we refine our processes around this and many other issues.</p>]]></description>
+</item>
+<item>
+<title>[Aggrend] What insights would you like to see in a future episode of the WoW: Forever Podcast?（已更新）</title>
+<link>https://thunderfurybbotw.github.io/RSS/blue/items/30199475-v2.html</link>
+<guid isPermaLink="false">blue-30199475-v2</guid>
+<pubDate>Fri, 25 Sep 2026 17:30:03 +0000</pubDate>
+<description><![CDATA[<p class="meta"><b>Aggrend</b>（WoW Game Developer） 修改了第 1 楼（第 2 版）</p><p>Greetings!</p>
+<p>We’ve been super excited about the reception to our first episode of the <a href="https://www.youtube.com/watch?v=m49-jvGPCkA">WoW: Forever Podcast</a> and are already gearing up for next week’s show!</p>
+<p>This next episode is going to focus heavily <strong><span class="bbcode-u">Class Design</span></strong> with special guests from our systems design team, so please look forward to that!</p>
+<p>Looking forward past that, the team wanted to know if there are any other topics that you would like developer insights on for future episodes?</p>
+<p>So, feel free to post and let us know what topics you’d like to see us dig into and discuss in the WoW: Forever Podcast!</p>]]></description>
 </item>
 <item>
 <title>[Kaivax] WoW Forever Beta Known Issues - October 8</title>
